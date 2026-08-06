@@ -24,9 +24,9 @@ export function Sidebar() {
                 </div>
                     
                 <div className="social-media">
-                    <SocialMedia icon={<i class="fa-brands fa-facebook"></i>} />
-                <SocialMedia  icon={<i class="fa-brands fa-twitter"></i>} />
-                <SocialMedia icon={<i class="fa-brands fa-instagram"></i>}/>
+                    <SocialMedia icon={<i className="fa-brands fa-facebook"></i>} />
+                <SocialMedia  icon={<i className="fa-brands fa-twitter"></i>} />
+                <SocialMedia icon={<i className="fa-brands fa-instagram"></i>}/>
                 </div>
             </div>
         </>
