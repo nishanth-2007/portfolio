@@ -1,8 +1,16 @@
-body{
-  margin: 30px  100px;
-  background: #000;
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
 body{
-  font-family:sans-serif;
+  background: #000;
+  font-family: sans-serif;
+  margin: 30px 100px;
+}
+
+#root{
+  width: 100%;
+
 }

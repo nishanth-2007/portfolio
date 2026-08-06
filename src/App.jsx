@@ -1,14 +1,14 @@
-import './App.css'
-import MainLayout from './layouts/MainLayout'
+import "./App.css";
+import MainLayout from "./layouts/MainLayout";
 
 function App() {
-  
-
   return (
     <>
-      <MainLayout />
+      <div className="app">
+        <MainLayout />
+      </div>
     </>
-  )
+  );
 }
 
-export default App
+export default App;

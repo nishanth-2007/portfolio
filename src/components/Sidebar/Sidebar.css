@@ -1,5 +1,6 @@
 .side-bar{
-    max-width: 230px;
+    width: 320px;
+    flex-shrink: 0;
     border: 2px solid black;
     margin: 56px;
     margin-left: 24px;
