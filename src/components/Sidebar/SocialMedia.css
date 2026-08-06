@@ -1,0 +1,13 @@
+.social-media{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding-top: 10px;
+    color: #8f8f8f;
+}
+
+.media-icon:hover{
+    color: #ffffff;
+    cursor: pointer;
+}
+

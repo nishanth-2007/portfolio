@@ -1,0 +1,43 @@
+.personal-content{
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    align-items: center;
+    gap: 10px;
+    padding-top: 26px;
+}
+
+.profile-img{
+    width: 150px;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background-color: rgb(72, 68, 68);
+    border-radius: 15px;
+}
+
+.profile-img img{
+    width: 150px;
+    align-items: center;
+}
+
+.profile-name{
+    text-align: center;
+}
+
+.name{
+    font-size: 26px;
+    padding: 10px 1px;
+    margin: 12px 1px;
+}
+
+.name-title{
+    display: inline-block;
+    font-size: 12px;
+    padding: 6px 16px;
+    background-color: rgb(72, 68, 68);
+    border-radius: 8px;
+    color: white;
+    text-align: center;
+}
+
