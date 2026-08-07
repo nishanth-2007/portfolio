@@ -1,5 +1,6 @@
 import Navbar from "../components/Navbar/Navbar";
 import { Sidebar } from "../components/Sidebar/Sidebar";
+import About from "../Pages/About/About";
 import "./MainLayout.css";
 
 function MainLayout() {
@@ -9,12 +10,13 @@ function MainLayout() {
 
       <div className="main-content">
         <div className="page-card">
-          
+          <div className="page-navbar">
             <Navbar />
-          
-          <div className="page-content"
-            //about resume...pages
-          ></div>
+          </div>
+
+          <div className="page-content">
+            <About />
+          </div>
         </div>
       </div>
     </div>

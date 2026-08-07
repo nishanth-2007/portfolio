@@ -1,0 +1,82 @@
+.about-page {
+  max-width: 100%;
+  padding: 14px;
+  margin: 10px;
+}
+
+.about-header {
+  color: var(--text-primary);
+  align-items: flex-start;
+  padding-bottom: 18px;
+  font-weight: 600;
+}
+
+.underline {
+  border-bottom: 6px solid var(--primary-color);
+  border-radius: var(--radius-medium);
+  width: 48px;
+}
+
+.about-intro {
+  padding-top: 22px;
+  color: var(--text-muted);
+  word-spacing: 1px;
+  line-height: 1.8;
+}
+
+.about-doing {
+  padding-top: 14px;
+  padding-bottom: 14px;
+}
+
+.about-doing-text {
+  color: var(--text-primary);
+  padding-bottom: 10px;
+}
+
+.about-skills {
+  display: grid;
+  grid-template-columns:repeat(auto-fit,minmax(380px,1fr));
+  gap: 24px;
+  margin-top: 20px;
+}
+
+.skill-card {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  align-items: center;
+  margin-top: 16px;
+  border: 1px solid var(--primary-color);
+  padding: 19px;
+  margin: 10px;
+  border-radius: var(--radius-large);
+  color: var(--text-primary);
+  text-align: center;
+}
+
+.skill-card-title {
+  padding-bottom: 10px;
+  padding-top: 10px;
+}
+
+@media (max-width: 720px) {
+  .about-page {
+    padding: 8px;
+    margin: 0;
+  }
+
+  .about-header {
+    font-size: 28px;
+  }
+
+  .about-skills {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .skill-card {
+    margin: 0;
+    padding: 16px;
+  }
+}

@@ -20,35 +20,50 @@
   font-size: 18px;
 
   flex-shrink: 0;
-
-
 }
 
-.contact-info{
-    display: flex;
-    flex-direction: column;
-    gap: 8px;
-    min-width: 0;
+.contact-info {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 0;
 }
 
-.contact-title{
-    font-size: 12px;
-    color: #8f8f8f;
-    text-transform: uppercase;
-    letter-spacing: 1px;
-    margin: 0;
+.contact-title {
+  font-size: 12px;
+  color: #8f8f8f;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin: 0;
 }
 
-.contact-link{
-    font-size: 15px;
-    color: #ffffff;
-    text-decoration: none;
-    transition: 0.2s ease;
-    white-space: nowrap;
-    overflow: hidden;
-    text-overflow: ellipsis;
+.contact-link {
+  font-size: 15px;
+  color: #ffffff;
+  text-decoration: none;
+  transition: 0.2s ease;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
-.contact-link:hover{
-    color: #f4c542;
+.contact-link:hover {
+  color: #f4c542;
+}
+
+@media (max-width: 720px) {
+  .contact-item {
+    gap: 14px;
+    margin-bottom: 18px;
+  }
+
+  .contact-icon {
+    width: 42px;
+    height: 42px;
+    font-size: 16px;
+  }
+
+  .contact-link {
+    white-space: normal;
+  }
 }

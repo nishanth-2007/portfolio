@@ -1,13 +1,19 @@
-.social-media{
-    display: flex;
-    justify-content: center;
-    gap: 20px;
-    padding-top: 10px;
-    color: #8f8f8f;
+.social-media {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding-top: 10px;
+  color: #8f8f8f;
+  flex-wrap: wrap;
 }
 
-.media-icon:hover{
-    color: #ffffff;
-    cursor: pointer;
+.media-icon:hover {
+  color: #ffffff;
+  cursor: pointer;
 }
 
+@media (max-width: 720px) {
+  .social-media {
+    gap: 14px;
+  }
+}
