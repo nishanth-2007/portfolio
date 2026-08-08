@@ -1,8 +1,16 @@
-function NavbarItem({text}) {
+import { NavLink } from "react-router-dom";
+
+function NavbarItem({text,path}) {
     return (
         <>
             <li className="navbar-item">
-                <button className="navbar-link"  >{text}</button>
+                <NavLink
+                
+                    to={path}
+                    className={({ isActive}) =>
+                        isActive?"navbar-link active":"navbar-link"
+                    }
+                >{text} </NavLink>
             </li>
         </>
     );

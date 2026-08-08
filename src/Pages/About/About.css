@@ -1,7 +1,9 @@
 .about-page {
   max-width: 100%;
-  padding: 14px;
-  margin: 10px;
+    padding: 70px 28px;
+    border-radius: var(--radius-large);
+    margin: 10px;
+    background-color: var(--bg-card);
 }
 
 .about-header {
@@ -36,7 +38,7 @@
 
 .about-skills {
   display: grid;
-  grid-template-columns:repeat(auto-fit,minmax(380px,1fr));
+  grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
   gap: 24px;
   margin-top: 20px;
 }
