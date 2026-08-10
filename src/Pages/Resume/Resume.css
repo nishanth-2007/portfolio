@@ -1,0 +1,62 @@
+.resume-content {
+  width: 100%;
+  padding: 70px 28px;
+  border-radius: var(--radius-large);
+  margin: 10px;
+  background-color: var(--bg-card);
+}
+
+.education {
+  padding: 24px;
+}
+
+.resume-header  h1 {
+  color: var(--text-primary);
+}
+
+.experience {
+  padding: 24px;
+}
+
+.resume-header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 18px;
+}
+
+.download-resume{
+    padding: 10px 18px;
+    border: 1px solid var(--primary-color);
+    border-radius: 10px;
+    color: var(--text-primary);
+    text-decoration: none;
+    transition: 0.2s ease;
+}
+
+.download-resume:hover {
+    background: var(--primary-color);
+    color: var(--bg-main);
+}
+
+@media (max-width: 720px) {
+  .resume-content {
+    padding: 24px 16px;
+    margin: 0;
+  }
+
+  .education,
+  .experience {
+    padding: 16px 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .resume-content {
+    padding: 20px 14px;
+  }
+
+  .resume-header h1 {
+    font-size: 24px;
+  }
+}

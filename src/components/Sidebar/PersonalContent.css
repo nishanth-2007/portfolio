@@ -65,3 +65,27 @@
     text-align: left;
   }
 }
+
+@media (max-width: 480px) {
+  .personal-content {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 12px;
+  }
+
+  .profile-img,
+  .profile-img img {
+    width: 84px;
+  }
+
+  .name {
+    font-size: 20px;
+    text-align: center;
+  }
+
+  .profile-name {
+    text-align: center;
+  }
+}

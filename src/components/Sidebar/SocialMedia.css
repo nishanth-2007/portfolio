@@ -17,3 +17,10 @@
     gap: 14px;
   }
 }
+
+@media (max-width: 480px) {
+  .social-media {
+    gap: 12px;
+    padding-top: 6px;
+  }
+}
