@@ -1,34 +1,77 @@
 import PersonalContent from "./PersonalContent";
 import ContactItem from "./ContactItem";
 import SocialMedia from "./SocialMedia";
+import { useEffect, useState } from "react";
 import "./Sidebar.css";
 
 export function Sidebar() {
-    return (
-        <>
-            <div className="side-bar">
-                <PersonalContent />
+  const [showContacts, setShowContacts] = useState(true);
 
-                <div className="horizontal-line">  </div>
+  useEffect(() => {
+    const mobileQuery = window.matchMedia("(max-width: 1024px)");
 
-                <div className="contact-details">
+    const updateSidebarState = () => {
+      setShowContacts(!mobileQuery.matches);
+    };
 
-                    <ContactItem icon={<i className="fa-regular fa-envelope"></i>} title={"Email"} value={"godasunishanth04@gmail.com"} />
-                    
-                    <ContactItem icon={<i className="fa-solid fa-phone"></i>} title={"Phone"} value={"+91 7702842815"} />
-                    
-                    <ContactItem icon={<i className="fa-solid fa-calendar-days"></i>} title={"Birthday"} value={"May 05, 2007"} />
-                    
-                    <ContactItem  icon={<i className="fa-solid fa-location-dot"></i>} title={"Location"} value={"Visakhapatnam"} />
+    updateSidebarState();
+    mobileQuery.addEventListener("change", updateSidebarState);
 
-                </div>
-                    
-                <div className="social-media">
-                    <SocialMedia icon={<i className="fa-brands fa-facebook"></i>} />
-                <SocialMedia  icon={<i className="fa-brands fa-twitter"></i>} />
-                <SocialMedia icon={<i className="fa-brands fa-instagram"></i>}/>
-                </div>
-            </div>
-        </>
-    );
+    return () => {
+      mobileQuery.removeEventListener("change", updateSidebarState);
+    };
+  }, []);
+
+  return (
+    <>
+      <div
+        className={`side-bar ${showContacts ? "is-expanded" : "is-collapsed"}`}
+      >
+        <PersonalContent />
+
+        <button
+          type="button"
+          className="show-contacts-button"
+          onClick={() => setShowContacts((current) => !current)}
+          aria-expanded={showContacts}
+        >
+          {showContacts ? "Hide Contacts" : "Show Contacts"}
+        </button>
+
+        <div className="horizontal-line"> </div>
+
+        <div className="contact-details">
+          <ContactItem
+            icon={<i className="fa-regular fa-envelope"></i>}
+            title={"Email"}
+            value={"godasunishanth04@gmail.com"}
+          />
+
+          <ContactItem
+            icon={<i className="fa-solid fa-phone"></i>}
+            title={"Phone"}
+            value={"+91 7702842815"}
+          />
+
+          <ContactItem
+            icon={<i className="fa-solid fa-calendar-days"></i>}
+            title={"Birthday"}
+            value={"May 05, 2007"}
+          />
+
+          <ContactItem
+            icon={<i className="fa-solid fa-location-dot"></i>}
+            title={"Location"}
+            value={"Visakhapatnam"}
+          />
+        </div>
+
+        <div className="social-media">
+          <SocialMedia icon={<i className="fa-brands fa-facebook"></i>} />
+          <SocialMedia icon={<i className="fa-brands fa-twitter"></i>} />
+          <SocialMedia icon={<i className="fa-brands fa-instagram"></i>} />
+        </div>
+      </div>
+    </>
+  );
 }
