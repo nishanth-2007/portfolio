@@ -1,11 +1,18 @@
 import "./SocialMedia.css";
 
-function SocialMedia({icon}) {
+function SocialMedia({icon,href}) {
     return (
         <>
+                 <a
+            href={href}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="social-link"
+        >
                 <div className="media-icon">
                     {icon}
-                </div>
+            </div>
+        </a>
         </>
     );
 }

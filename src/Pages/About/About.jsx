@@ -17,16 +17,7 @@ function About() {
             title: "Web Development",
             text:"High-quality development of sites at the professional level."
         },
-        {
-            icon: designImage,
-            title: "Web Design",
-            text: "The most modern and high-quality design made at a professional level."
-        },
-        {
-            icon: devImage,
-            title: "Web Development",
-            text:"High-quality development of sites at the professional level."
-        }
+        
     ]
 
   return (
@@ -55,6 +46,8 @@ function About() {
                       </div>
                   </div>
               </div>
+
+              
       </div>
     </>
   );

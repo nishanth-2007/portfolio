@@ -7,9 +7,19 @@
   flex-wrap: wrap;
 }
 
-.media-icon:hover {
-  color: #ffffff;
-  cursor: pointer;
+.social-link {
+  color: var(--text-muted);
+  text-decoration: none;
+  font-size: 18px;
+  transition:
+    color 0.2s ease,
+    transform 0.2s ease;
+  animation: social-rise 0.45s ease both;
+}
+
+.social-link:hover {
+  color: var(--primary-color);
+  transform: translateY(-2px);
 }
 
 @media (max-width: 720px) {
@@ -22,5 +32,24 @@
   .social-media {
     gap: 12px;
     padding-top: 6px;
+  }
+}
+
+@keyframes social-rise {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .social-link {
+    animation: none;
+    transition: none;
   }
 }

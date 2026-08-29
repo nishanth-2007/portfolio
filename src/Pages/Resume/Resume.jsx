@@ -9,13 +9,23 @@ function Resume() {
       <div className="resume-content">
         <div className="resume-header">
           <h1>Resume</h1>
-          <a
-            href=""
-            download="Godasu_Nishanth_Resume.pdf"
-            className="download-resume"
-          >
-            Download Resume
-          </a>
+          <div className="resume-actions">
+            <a
+              href="/resume.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="download-resume"
+            >
+              View Resume
+            </a>
+            <a
+              href="/resume.pdf"
+              download="Godasu_Nishanth_Resume.pdf"
+              className="download-resume"
+            >
+              Download Resume
+            </a>
+          </div>
         </div>
 
         <div className="underline"></div>

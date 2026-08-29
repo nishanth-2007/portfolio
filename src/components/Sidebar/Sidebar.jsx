@@ -43,14 +43,16 @@ export function Sidebar() {
         <div className="contact-details">
           <ContactItem
             icon={<i className="fa-regular fa-envelope"></i>}
-            title={"Email"}
-            value={"godasunishanth04@gmail.com"}
+            title="Email"
+            value="godasunishanth04@gmail.com"
+            href="https://mail.google.com/mail/?view=cm&fs=1&to=godasunishanth04@gmail.com"
           />
 
           <ContactItem
             icon={<i className="fa-solid fa-phone"></i>}
             title={"Phone"}
-            value={"+91 7702842815"}
+            value="+91 7702842815"
+            href="tel:+917702842815"
           />
 
           <ContactItem
@@ -67,9 +69,18 @@ export function Sidebar() {
         </div>
 
         <div className="social-media">
-          <SocialMedia icon={<i className="fa-brands fa-facebook"></i>} />
-          <SocialMedia icon={<i className="fa-brands fa-twitter"></i>} />
-          <SocialMedia icon={<i className="fa-brands fa-instagram"></i>} />
+          <SocialMedia
+            icon={<i className="fa-brands fa-facebook"></i> }
+            href="https://www.facebook.com/profile.php?id=61593679182432/"
+          />
+          <SocialMedia
+            icon={<i className="fa-brands fa-twitter"></i>}
+            href="https://x.com/gnishanth04/"
+          />
+          <SocialMedia
+            icon={<i className="fa-brands fa-instagram"></i>}
+            href="https://www.instagram.com/nishanth__godasu/"
+          />
         </div>
       </div>
     </>

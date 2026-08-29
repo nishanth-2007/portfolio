@@ -2,20 +2,19 @@ function AboutIntro() {
   return (
     <div className="about-intro">
       <p>
-        Lorem ipsum dolor sit, amet consectetur adipisicing elit. Fugit eligendi
-        illo corrupti facilis aspernatur ducimus dolore vel suscipit deserunt
-        eveniet soluta, magnam eum explicabo repellat aut accusantium cum ullam
-        optio.
-          </p>
-          <br></br>
+        I'm a Computer Science and Engineering student at MVGR College of
+        Engineering, focused on building practical software and strengthening my
+        problem-solving skills.
+      </p>
+      <br></br>
       <p>
-        Lorem ipsum dolor sit amet, consectetur adipisicing elit. Officiis velit
-        aliquam officia, commodi accusantium natus laudantium cupiditate sunt
-        quis ex earum pariatur distinctio, eligendi dolorum itaque voluptatum
-        et. Totam assumenda voluptas hic velit odit sequi cumque quas aut
-        consequuntur vel, quisquam esse ipsum iusto ducimus, voluptates earum
-        labore culpa dicta rem soluta, praesentium laboriosam tenetur. Earum cum
-        vero modi iure.
+        My current focus is JavaScript, React, and frontend development, while
+        I'm expanding my knowledge of backend technologies such as Node.js,
+        Express.js, and MongoDB. I'm also actively practicing Data Structures
+        and Algorithms in Java. I learn by building projects, solving problems,
+        and understanding the concepts behind the tools I use. My goal is to
+        continuously improve as a developer and turn what I learn into useful,
+        real-world applications.
       </p>
     </div>
   );

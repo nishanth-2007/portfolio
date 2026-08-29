@@ -3,6 +3,7 @@
   align-items: center;
   gap: 18px;
   margin-bottom: 24px;
+  animation: contact-rise 0.45s ease both;
 }
 
 .contact-icon {
@@ -47,6 +48,15 @@
   color: #f4c542;
 }
 
+.contact-item a {
+  text-decoration: none;
+  color: var(--text-primary);
+}
+
+.contact-item a:hover {
+  color: var(--primary-color);
+}
+
 @media (max-width: 720px) {
   .contact-item {
     gap: 14px;
@@ -77,5 +87,23 @@
 
   .contact-link {
     font-size: 14px;
+  }
+}
+
+@keyframes contact-rise {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .contact-item {
+    animation: none;
   }
 }

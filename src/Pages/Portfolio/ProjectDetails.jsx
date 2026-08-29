@@ -11,7 +11,7 @@ function ProjectDetails() {
     );
 
     if (!project) {
-    return <h1>Project not found</h1>;
+    return <h1>Page not found</h1>;
 }
 
     return (

@@ -1,12 +1,13 @@
 import "./PersonalContent.css"
-import avatar from "../../assets/Images/my-avatar.png"
+// import avatar from "../../assets/Images/my-avatar.png"
+import photo from "../../assets/Images/passport photo.jpeg"
 
 function PersonalContent() {
   return (
     <>
       <div className="personal-content">
         <div className="profile-img">
-          <img src={avatar} alt="" />
+          <img src={photo} alt="Godasu Nishanth" />
         </div>
         <div className="profile-name">
           <h2 className="name">Godasu Nishanth</h2>

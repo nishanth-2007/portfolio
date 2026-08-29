@@ -15,6 +15,7 @@
   height: fit-content;
   max-width: 100%;
   box-sizing: border-box;
+  animation: sidebar-enter 0.55s ease both;
 }
 
 .show-contacts-button {
@@ -32,11 +33,32 @@
 
 .show-contacts-button:hover {
   background: rgba(246, 196, 83, 0.08);
+  transform: translateY(-1px);
 }
 
 .horizontal-line {
   border: 1px solid grey;
   margin: 20px 1px;
+}
+
+.side-bar .contact-details > * {
+  animation: sidebar-item-in 0.45s ease both;
+}
+
+.side-bar .contact-details > *:nth-child(1) {
+  animation-delay: 0.08s;
+}
+
+.side-bar .contact-details > *:nth-child(2) {
+  animation-delay: 0.14s;
+}
+
+.side-bar .contact-details > *:nth-child(3) {
+  animation-delay: 0.2s;
+}
+
+.side-bar .contact-details > *:nth-child(4) {
+  animation-delay: 0.26s;
 }
 
 @media (max-width: 1024px) {
@@ -68,5 +90,41 @@
   .show-contacts-button {
     align-self: stretch;
     width: 100%;
+  }
+}
+
+@keyframes sidebar-enter {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes sidebar-item-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .side-bar,
+  .side-bar .contact-details > *,
+  .show-contacts-button {
+    animation: none;
+  }
+
+  .show-contacts-button {
+    transition: none;
   }
 }

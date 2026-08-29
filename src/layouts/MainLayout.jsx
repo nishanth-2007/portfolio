@@ -2,23 +2,23 @@ import Navbar from "../components/Navbar/Navbar";
 import { Sidebar } from "../components/Sidebar/Sidebar";
 import About from "../Pages/About/About";
 import "./MainLayout.css";
-import { Outlet } from "react-router-dom";
+import { Outlet, useLocation } from "react-router-dom";
 
 function MainLayout() {
+  const location = useLocation();
+
   return (
-     <div className="layout">
+    <div className="layout">
+      <Sidebar />
 
-            <Sidebar />
+      <div className="main-content">
+        <Navbar />
 
-            <div className="main-content">
-
-                <Navbar />
-
-                <Outlet />
-
-            </div>
-
+        <div className="page-transition" key={location.pathname}>
+          <Outlet />
         </div>
+      </div>
+    </div>
   );
 }
 

@@ -2,7 +2,7 @@
     width: 100%;
   padding: clamp(24px, 4vw, 70px) clamp(16px, 2.5vw, 28px);
   border-radius: var(--radius-large);
-  margin: 10px 0 0;
+  /* margin: 10px 0 0; */
   background-color: var(--bg-card);
   box-sizing: border-box;
 }
@@ -102,6 +102,13 @@
 
 .connection-links a i{
     margin-right: 10px;
+}
+
+
+.form-success {
+    margin-top: 16px;
+    color: var(--primary-color);
+    text-align: right;
 }
 
 @media(max-width:720px){
