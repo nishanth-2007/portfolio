@@ -1,13 +1,14 @@
 .navbar {
-  top: -12px;
+  position: relative;
+  top: 0;
   right: 0;
   padding: 16px 0;
   background: #2d2929;
   border-radius: 10px;
-  width: fit-content;
   max-width: 100%;
   z-index: 10;
   width: 100%;
+  box-sizing: border-box;
 }
 
 .navbar-list {

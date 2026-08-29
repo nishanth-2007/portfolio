@@ -1,0 +1,132 @@
+.project-details-page {
+  width: 100%;
+  padding: clamp(24px, 4vw, 70px) clamp(16px, 2.5vw, 28px);
+  border-radius: var(--radius-large);
+  margin: 10px 0 0;
+  background-color: var(--bg-card);
+  box-sizing: border-box;
+}
+
+.project-info {
+  max-width: 900px;
+  margin: clamp(24px, 5vw, 40px) auto 0;
+}
+
+.project-section {
+  margin-bottom: 35px;
+}
+
+.project-section h2 {
+  color: var(--primary-color);
+  margin-bottom: 12px;
+  font-size: 22px;
+}
+
+.project-section p {
+  color: var(--text-muted);
+  line-height: 1.8;
+  font-size: 16px;
+  overflow-wrap: anywhere;
+}
+
+.project-features {
+  color: var(--text-muted);
+  padding-left: 20px;
+}
+
+.project-features li {
+  margin-bottom: 10px;
+  line-height: 1.6;
+}
+
+.project-technologies {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.project-technologies span {
+  padding: 8px 14px;
+  border: 1px solid var(--primary-color);
+  border-radius: 20px;
+
+  color: var(--primary-color);
+  font-size: 14px;
+}
+
+.projects-link {
+  display: flex;
+  gap: 15px;
+  margin-top: 30px;
+  flex-wrap: wrap;
+}
+
+.projects-link a {
+  padding: 10px 20px;
+  border: 2px solid;
+  border-radius: 8px;
+  text-decoration: none;
+  color: #000;
+  background: var(--primary-color);
+  transition: 0.2s ease;
+}
+
+.projects-link a:hover {
+  transform: translateY(-2px);
+}
+
+.back-button {
+  display: block;
+  width: fit-content;
+  margin-left: auto;
+  color: #ffff;
+  text-decoration: none;
+  padding: 10px 10px;
+  border: 2px solid var(--primary-color);
+  border-radius: var(--radius-medium);
+}
+
+.back-button:hover {
+  cursor: pointer;
+  color: black;
+  background-color: var(--primary-color);
+  font-weight: 500;
+}
+
+.project-details-img {
+  width: 90%;
+  max-width: 900px;
+  height: auto;
+  display: block;
+  margin: 18px auto 0;
+}
+
+@media (max-width: 720px) {
+  .project-details-page {
+    margin: 0;
+  }
+
+  .back-button {
+    margin-top: 16px;
+  }
+
+  .project-section h2 {
+    font-size: 20px;
+  }
+
+  .projects-link {
+    gap: 12px;
+  }
+
+  .projects-link a,
+  .back-button {
+    width: 100%;
+    text-align: center;
+  }
+
+ 
+
+  .project-details-img {
+    width: 100%;
+  }
+}

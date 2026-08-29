@@ -96,18 +96,12 @@ body {
   font-family: sans-serif;
   overflow-x: hidden;
   color: var(--text-primary);
+  line-height: 1.5;
 }
 
-@media (max-width: 768px) {
-  body {
-    padding: 20px 16px;
-  }
-}
-
-@media (max-width: 480px) {
-  body {
-    padding: 12px 10px 24px;
-  }
+img {
+  max-width: 100%;
+  display: block;
 }
 
 #root {

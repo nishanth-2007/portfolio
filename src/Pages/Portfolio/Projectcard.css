@@ -1,0 +1,42 @@
+.project-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-large);
+  overflow: hidden;
+  cursor: pointer;
+  transition: 0.25s ease;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+  border-color: var(--primary-color);
+}
+
+.project-img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.project-content {
+  padding: 20px;
+  flex: 1;
+}
+
+.project-card-link {
+  text-decoration: none;
+  color: inherit;
+}
+
+.project-title {
+  color: var(--text-primary);
+  margin-bottom: 10px;
+}
+
+.project-des {
+  color: var(--text-muted);
+  line-height: 1.6;
+}

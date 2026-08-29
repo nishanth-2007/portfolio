@@ -1,0 +1,33 @@
+.portfolio-container {
+  width: 100%;
+  padding: clamp(24px, 4vw, 70px) clamp(16px, 2.5vw, 28px);
+  border-radius: var(--radius-large);
+  margin: 10px 0 0;
+  background-color: var(--bg-card);
+  box-sizing: border-box;
+}
+
+.header {
+  padding-bottom: 18px;
+}
+
+.projects {
+  padding-top: 32px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 24px;
+  width: 100%;
+}
+
+@media (max-width: 1024px) {
+  .projects {
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  }
+}
+
+@media (max-width: 720px) {
+  .projects {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+}

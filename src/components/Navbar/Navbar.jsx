@@ -11,7 +11,6 @@ function Navbar() {
           <NavbarItem text="About" path="/" />
           <NavbarItem text="Resume" path="/resume" />
           <NavbarItem text="Portfolio" path="/portfolio" />
-          <NavbarItem text="Blog" path="/blog" />
           <NavbarItem text="Contact" path="/contact" />
         </ul>
       </nav>

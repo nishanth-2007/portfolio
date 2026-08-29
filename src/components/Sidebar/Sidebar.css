@@ -1,9 +1,9 @@
 .side-bar {
-  width: 320px;
+  width: min(320px, 100%);
   flex-shrink: 0;
   border: 2px solid black;
   align-self: flex-start;
-  padding: 36px;
+  padding: clamp(20px, 2vw, 36px);
   display: flex;
   flex-direction: column;
   border-radius: 25px;
@@ -11,8 +11,10 @@
   color: white;
   /* border: 0.1rem solid #8f8f8f ; */
   position: sticky;
-  top: 30px;
+  top: 24px;
   height: fit-content;
+  max-width: 100%;
+  box-sizing: border-box;
 }
 
 .show-contacts-button {
@@ -59,7 +61,7 @@
 
 @media (max-width: 720px) {
   .side-bar {
-    padding: 24px 20px;
+    padding: 20px 16px;
     border-radius: 20px;
   }
 
