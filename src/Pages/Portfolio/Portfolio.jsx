@@ -3,7 +3,7 @@ import "./Portfolio.css";
 import ProjectDetails from "./ProjectDetails";
 import  projects  from "../../data/projects";
 
-export function Portfolio() {
+ function Portfolio() {
 
     
 
@@ -26,3 +26,5 @@ export function Portfolio() {
         </div>
     );
 }
+
+export default Portfolio;
